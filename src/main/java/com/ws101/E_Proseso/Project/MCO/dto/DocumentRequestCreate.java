@@ -17,8 +17,8 @@ import java.math.BigDecimal;
  * </ul>
  *
  * @param documentType  the selected document type; must not be blank
- * @param firstName     requester's given name; must not be blank
- * @param lastName      requester's family name; must not be blank
+ * @param requesterFirstName     requester's given name; must not be blank
+ * @param requesterLastName      requester's family name; must not be blank
  * @param address       requester's home address; must not be blank
  * @param purpose       the stated purpose of the request; must not be blank
  * @param notes         optional free-text notes; maps to {@code #req-notes}
@@ -26,8 +26,8 @@ import java.math.BigDecimal;
  */
 public record DocumentRequestCreate(
         @NotBlank String documentType,
-        @NotBlank String firstName,
-        @NotBlank String lastName,
+        @NotBlank String requesterFirstName,
+        @NotBlank String requesterLastName,
         @NotBlank String address,
         @NotBlank String purpose,
         String notes,
